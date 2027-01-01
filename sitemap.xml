@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://chessidence.com/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/"/>
+  </url>
+  <url><loc>https://chessidence.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/"/>
+  </url>
+  <url><loc>https://chessidence.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/"/>
+  </url>
+  <url><loc>https://chessidence.com/a-propos/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/en/about/"/>
+  </url>
+  <url><loc>https://chessidence.com/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/a-propos/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/en/about/"/>
+  </url>
+  <url><loc>https://chessidence.com/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/en/faq/"/>
+  </url>
+  <url><loc>https://chessidence.com/en/faq/</loc>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://chessidence.com/faq/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://chessidence.com/en/faq/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://chessidence.com/en/faq/"/>
+  </url>
+</urlset>
